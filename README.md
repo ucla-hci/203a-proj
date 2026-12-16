@@ -1,5 +1,7 @@
 # ECE 203A Winter 2027: team repo
 
+Template: <https://github.com/ucla-hci/203a-proj>
+
 Your team keeps all its work for ECE 203A (Human Factors in AI) in one repo made from this template:
 the mini project in `mini-project/` and the course project in `project/`.
 Course site: <https://courses.hci.prof/203a>
