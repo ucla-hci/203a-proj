@@ -1,0 +1,75 @@
+% ECE 203A course project paper: UIST format (ACM acmart, sigconf, 2 columns).
+% Limit: 6 pages.
+% Build: latexmk -pdf main.tex   (or upload this folder to Overleaf)
+% Section rules for this course:
+%   - Related work is ONE paragraph inside the Introduction; no Related Work section.
+%   - No Discussion or Conclusion sections.
+%   - Figures count for much of the grade: use plenty of them.
+\documentclass[sigconf]{acmart}
+
+% Course paper, not a submission: drop ACM's copyright block and reference format.
+\settopmatter{printacmref=false}
+\setcopyright{none}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\acmConference[ECE 203A]{Human Factors in AI}{Winter 2027}{UCLA}
+
+\usepackage{graphicx}
+
+\begin{document}
+
+\title{CODE NAME: One-Line Description of Your Tool}
+
+\author{First Author}
+\affiliation{\institution{UCLA}\country{USA}}
+\email{first@ucla.edu}
+
+\author{Second Author}
+\affiliation{\institution{UCLA}\country{USA}}
+\email{second@ucla.edu}
+
+\begin{abstract}
+  One paragraph: the scientists and their problem, the human factor, what your tool does, and what
+  your user study found.
+\end{abstract}
+
+% Checkpoint 1 (Mon 3/1): the teaser figure must be on page 1.
+\begin{teaserfigure}
+  \centering
+  \includegraphics[width=\textwidth]{figures/teaser}
+  \caption{Teaser: show a scientist using your tool on a real task, and how it addresses the human
+    factor. A reader should get the main idea from this figure alone.}
+  \Description{Describe the teaser figure for readers who cannot see it.}
+  \label{fig:teaser}
+\end{teaserfigure}
+
+\maketitle
+
+% ---------------------------------------------------------------------------
+% Checkpoint 1 (Mon 3/1): Introduction + teaser figure. Findings may be left empty.
+\section{Introduction}
+% The scientific field and research problem. The human factor and the evidence that scientists
+% run into it (mini project IDs encouraged). One paragraph of related work. What your tool does.
+% Your study and its findings (leave for later). Contributions.
+
+% ---------------------------------------------------------------------------
+% Checkpoint 2 (Wed 3/10): System design.
+\section{System Design}
+% Design rationale: how each design decision addresses the human factor. Walk through the tool
+% with figures (screenshots, diagrams). Implementation in brief.
+
+% ---------------------------------------------------------------------------
+% Protocol (Wed 3/3): this section is your user study protocol. Get it approved before recruiting.
+\section{User Study}
+% Research questions or hypotheses. Participants (n >= 10 scientists) and recruitment.
+% Tasks and materials. Conditions, if any. Procedure, step by step, with timing.
+% Measures (what you record and how) and analysis plan. Consent and data handling.
+
+% ---------------------------------------------------------------------------
+% Final paper (Fri 3/19).
+\section{Findings}
+% Results, organized by research question. Use figures and tables.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\end{document}

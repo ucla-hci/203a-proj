@@ -16,3 +16,14 @@
 .DS_Store
 .vscode/
 .idea/
+
+# LaTeX build files (commit main.tex, references.bib, figures, and the compiled paper.pdf)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+project/paper/main.pdf

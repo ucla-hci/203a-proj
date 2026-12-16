@@ -20,10 +20,13 @@ Course site: <https://courses.hci.prof/203a>
 |---|---|---|---|
 | Mini project data | `mini-project/` | Wed 1/27 | Repo link through the mini project form |
 | Project proposal | `project/proposal.pdf` | Wed 2/3 | Repo link through the proposal form |
-| User study protocol | `project/protocol.pdf` | Wed 3/3 | Push to the repo |
-| Final paper | `project/paper.pdf` | Fri 3/19 | Push to the repo |
+| Paper checkpoint 1: Introduction + teaser figure | `project/paper/` | Mon 3/1 | Push to the repo |
+| User study protocol (the paper's User Study section) | `project/paper/` | Wed 3/3 | Push to the repo |
+| Paper checkpoint 2: System Design section | `project/paper/` | Wed 3/10 | Push to the repo |
+| Final paper | `project/paper/` and `project/paper.pdf` | Fri 3/19 | Push to the repo |
 
-Each deliverable is graded as the repo stands at its deadline.
+Each deliverable is graded as the repo stands at its deadline. A missed checkpoint costs 5% of your
+course grade. `project/README.md` has the details and the LaTeX paper starter.
 
 If you form a new team for the course project, either make a new repo from this template or build on
 one member's mini project repo. Either way, merge or move the mini project data you use into the

@@ -1,6 +1,8 @@
 # Interview guide (starter)
 
-Adapt these to your field after the Week 2 interview lecture. Aim for 30–45 minutes.
+These questions are a placeholder to get you started, not a script you must follow. Revise, reorder,
+drop, or add questions for your field after the Week 2 interview lecture, and keep your revised
+guide in this file. Aim for 30–45 minutes.
 Ask for concrete recent examples ("the last time you…") rather than opinions in general.
 
 ## Background (5 min)

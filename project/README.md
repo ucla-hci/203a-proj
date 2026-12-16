@@ -1,15 +1,30 @@
 # Course project
 
-Everything for the course project lives in this folder. Requirements and rubric: the Course Project
+Everything for the course project lives in this folder. Requirements and grading: the Course Project
 page on the course site.
 
-| File | Due | What it is |
-|---|---|---|
-| `proposal.pdf` | Wed 2/3 | One landscape slide: (1) field and problem, (2) human factor, (3) system sketch |
-| `protocol.pdf` | Wed 3/3 | User study protocol. The instructor must approve it before you recruit participants |
-| `paper.pdf` | Fri 3/19 | 6-page paper in UIST format |
+| What | Where | Due | Counts as |
+|---|---|---|---|
+| Proposal slide | `proposal.pdf` | Wed 2/3 | 5% |
+| Checkpoint 1: Introduction, with the teaser figure on page 1 (findings may be left empty) | `paper/` | Mon 3/1 | checkpoint |
+| User study protocol: the User Study section of the paper | `paper/` | Wed 3/3 | 5% |
+| Checkpoint 2: System Design section | `paper/` | Wed 3/10 | checkpoint |
+| Final paper | `paper/` (source) and `paper.pdf` (compiled) | Fri 3/19 | 45% |
 
-Put your system's code, the paper's source, figures, and study materials (consent form, tasks,
-questionnaires, de-identified data) in subfolders here, e.g. `src/`, `paper/`, `study/`.
+A missed checkpoint costs 5% of your course grade. Each item is graded as the repo stands at its
+deadline. The instructor must approve the protocol before you recruit participants.
 
-Study data follows the same rule as the mini project: de-identify it, and never commit recordings.
+## The paper
+
+`paper/main.tex` is a starter in UIST format (ACM `acmart`, `sigconf`, two columns). Its sections are
+already laid out in the order the deadlines above fill them in. Build it with `latexmk -pdf main.tex`,
+or upload the `paper/` folder to Overleaf. Replace `paper/figures/teaser.pdf` with your teaser figure.
+
+Course rules for the paper: 6 pages; related work is one paragraph in the
+introduction, with no separate section; no discussion or conclusion sections; plenty of figures.
+
+## Everything else
+
+Put your system's code and study materials (tasks, questionnaires, de-identified data) in subfolders
+here, e.g. `src/` and `study/`. Study data follows the same rule as the mini project: de-identify it,
+and never commit recordings.
