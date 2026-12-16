@@ -9,7 +9,7 @@ Course site: <https://courses.hci.prof/203a>
 ## Set up (once per team)
 
 1. Click **Use this template → Create a new repository**. Make it **private**.
-2. Add the teaching staff as collaborators (Settings → Collaborators): <!-- INSTRUCTOR: staff GitHub usernames -->
+2. Add the teaching staff as collaborators (Settings → Collaborators): `hotnAny`
 3. Add your teammates as collaborators.
 4. Replace `T00` with your team code (e.g. `T07`) in every file name and ID under `mini-project/`.
 5. Submit the repo link through the form on the course site (see the deadlines below).
@@ -38,19 +38,24 @@ course project repo, and submit its link with the proposal.
 |---|---|---|
 | `mini-project/interviews/T00-I1-transcript.md` | interview | De-identified transcript |
 | `mini-project/interviews/T00-I1-summary.md` | interview | Who you talked to, which AI tools they use and for what, coded quotes |
+| `mini-project/survey/T00-survey.csv` | team | Your survey responses, exported from your copy of the class Google Form |
 | `mini-project/findings.md` | team | 3–5 claims, each backed by evidence IDs |
 | `mini-project/interview-guide.md` | team | Starter questions; adapt them to your field |
 | `mini-project/consent-statement.md` | — | Read it verbatim at the start of every interview |
 
 Copy the two interview files for each further interview: `T00-I2-…`, `T00-I3-…`.
-Survey responses are collected by the class survey, so they do not go in this repo.
+Survey: make your own copy of the class Google Form (shared on the course site), keep the questions
+as they are, and send your copy's link to respondents. When you are done, export the responses as
+CSV (Responses → Download), add a first column `response_id` numbering the rows `T00-R01`, `T00-R02`,
+…, delete any names or email addresses respondents gave, and save it as
+`mini-project/survey/T00-survey.csv`.
 
 ### IDs
 
 - Team: `T07`
 - Interview: `T07-I1`, `T07-I2`, …
 - Quote: `T07-I1-Q1`, `T07-I1-Q2`, … (numbered within each interview)
-- Survey response: the `response_id` column of the class survey sheet, e.g. `R0123`
+- Survey response: `T07-R01`, `T07-R02`, … (the `response_id` column of your survey CSV)
 
 Every claim in `findings.md` cites IDs. Cited IDs are checked automatically, so a typo makes your
 claim unsupported. Keep the file names and IDs exactly in this form.

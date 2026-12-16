@@ -16,11 +16,13 @@ deadline. The instructor must approve the protocol before you recruit participan
 
 ## The paper
 
-`paper/main.tex` is a starter in UIST format (ACM `acmart`, `sigconf`, two columns). Its sections are
-already laid out in the order the deadlines above fill them in. Build it with `latexmk -pdf main.tex`,
+`paper/main.tex` is a starter in UIST format (ACM `acmart`, `sigconf`, two columns). Each section is its
+own file in `paper/sections/`, and figures go in `paper/figures/`. Build it with `latexmk -pdf main.tex`,
 or upload the `paper/` folder to Overleaf. Replace `paper/figures/teaser.pdf` with your teaser figure.
 
-Course rules for the paper: 6 pages; related work is one paragraph in the
+Course rules for the paper: at most 4,000 words of body text (the abstract and all sections;
+references, captions, and text inside figures and tables do not count; check with
+`texcount -inc -merge -total main.tex` and read "Words in text"); related work is one paragraph in the
 introduction, with no separate section; no discussion or conclusion sections; plenty of figures.
 
 ## Everything else

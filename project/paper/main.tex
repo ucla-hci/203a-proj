@@ -1,5 +1,7 @@
 % ECE 203A course project paper: UIST format (ACM acmart, sigconf, 2 columns).
-% Limit: 6 pages.
+% Limit: 4,000 words of body text (abstract + sections); references, captions, and text in
+% figures and tables do not count. Check with: texcount -inc -merge -total main.tex
+% and read the "Words in text" line.
 % Build: latexmk -pdf main.tex   (or upload this folder to Overleaf)
 % Section rules for this course:
 %   - Related work is ONE paragraph inside the Introduction; no Related Work section.
@@ -44,30 +46,11 @@
 
 \maketitle
 
-% ---------------------------------------------------------------------------
-% Checkpoint 1 (Mon 3/1): Introduction + teaser figure. Findings may be left empty.
-\section{Introduction}
-% The scientific field and research problem. The human factor and the evidence that scientists
-% run into it (mini project IDs encouraged). One paragraph of related work. What your tool does.
-% Your study and its findings (leave for later). Contributions.
-
-% ---------------------------------------------------------------------------
-% Checkpoint 2 (Wed 3/10): System design.
-\section{System Design}
-% Design rationale: how each design decision addresses the human factor. Walk through the tool
-% with figures (screenshots, diagrams). Implementation in brief.
-
-% ---------------------------------------------------------------------------
-% Protocol (Wed 3/3): this section is your user study protocol. Get it approved before recruiting.
-\section{User Study}
-% Research questions or hypotheses. Participants (n >= 10 scientists) and recruitment.
-% Tasks and materials. Conditions, if any. Procedure, step by step, with timing.
-% Measures (what you record and how) and analysis plan. Consent and data handling.
-
-% ---------------------------------------------------------------------------
-% Final paper (Fri 3/19).
-\section{Findings}
-% Results, organized by research question. Use figures and tables.
+% One file per section, in sections/. Edit those files, not this block.
+\input{sections/introduction}   % Checkpoint 1, Mon 3/1 (with the teaser figure above)
+\input{sections/system-design}  % Checkpoint 2, Wed 3/10
+\input{sections/user-study}     % Protocol, Wed 3/3
+\input{sections/findings}       % Final paper, Fri 3/19
 
 \bibliographystyle{ACM-Reference-Format}
 \bibliography{references}
