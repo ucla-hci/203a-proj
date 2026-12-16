@@ -1,0 +1,18 @@
+# Interview and study recordings must never be committed (see README: De-identification).
+*.m4a
+*.mp3
+*.wav
+*.aac
+*.ogg
+*.flac
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.mkv
+*.avi
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
