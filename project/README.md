@@ -10,6 +10,7 @@ page on the course site.
 | User study protocol: the User Study section of the paper | `paper/` | Wed 3/3 | 5% |
 | Checkpoint 2: System Design section | `paper/` | Wed 3/10 | checkpoint |
 | Final paper | `paper/` (source) and `paper.pdf` (compiled) | Fri 3/19 | 45% |
+| Sources: code, design files, study materials and data | `system/`, `design/`, `study/` | Fri 3/19 | with the paper |
 
 A missed checkpoint costs 5% of your course grade. Each item is graded as the repo stands at its
 deadline. The instructor must approve the protocol before you recruit participants.
@@ -25,8 +26,18 @@ references, captions, and text inside figures and tables do not count; check wit
 `texcount -inc -merge -total main.tex` and read "Words in text"); related work is one paragraph in the
 introduction, with no separate section; no discussion or conclusion sections; plenty of figures.
 
-## Everything else
+## Sources: code, design files, study materials and data
 
-Put your system's code and study materials (tasks, questionnaires, de-identified data) in subfolders
-here, e.g. `src/` and `study/`. Study data follows the same rule as the mini project: de-identify it,
-and never commit recordings.
+Submit everything the paper and the demo rest on, in these folders. Each has a README with its rules.
+
+| Folder | What goes in it |
+|---|---|
+| `system/` | The tool's source code, and a README with the commands to set it up and run it |
+| `design/` | Sketches, wireframes, mockups, figure source files, and links to files kept in Figma or similar |
+| `study/materials/` | Tasks, questionnaires, and interview questions used in the pilot and the user study |
+| `study/data/` | De-identified pilot and user study data, named by participant ID (`T07-P01`) |
+| `study/analysis/` | The scripts or notebooks that produce every number, table and chart in the paper |
+
+The sources are graded with the final paper, as they stand on Fri 3/19. Never commit API keys
+(`.env` is ignored by git) or recordings, and de-identify study data the same way as the mini project
+data.

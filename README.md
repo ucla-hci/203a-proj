@@ -24,6 +24,7 @@ Course site: <https://courses.hci.prof/203a>
 | User study protocol (the paper's User Study section) | `project/paper/` | Wed 3/3 | Push to the repo |
 | Paper checkpoint 2: System Design section | `project/paper/` | Wed 3/10 | Push to the repo |
 | Final paper | `project/paper/` and `project/paper.pdf` | Fri 3/19 | Push to the repo |
+| Sources: code, design files, study materials and data | `project/system/`, `project/design/`, `project/study/` | Fri 3/19 | Push to the repo |
 
 Each deliverable is graded as the repo stands at its deadline. A missed checkpoint costs 5% of your
 course grade. `project/README.md` has the details and the LaTeX paper starter.
